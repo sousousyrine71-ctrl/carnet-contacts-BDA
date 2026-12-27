@@ -11,3 +11,14 @@ def afficher_contacts():
 if name == "main":
     ajouter_contact("Syrine", "22123456", "syrine@email.com")
     afficher_contacts()
+
+def rechercher_contact (nom):
+    if nom in contacts:
+        print (f"Trouvé : {nom} -> {contacts[nom]}")
+    else:
+        print("contact introuvable.")
+
+def supprimer_contact(nom):
+    if nom in contacts:
+        del contacts[nom]
+        print(f"contact{nom}supprimé.")
