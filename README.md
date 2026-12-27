@@ -10,3 +10,4 @@ Membre 2 : Meryam Fatnassi (feature/meryam)
 [x] Une branche dédiée par membre (feature/syrine et feature/meryam)
 [x] Deux Pull Requests relues et fusionnées
 [x] Un conflit résolu sur GitHub
+Mise a jour par syrine-version 1.0
